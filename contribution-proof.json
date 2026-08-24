@@ -1,0 +1,7 @@
+{
+  "artifact_url": "https://github.com/Carlys17/technocore-did-starter",
+  "commit": "ad23c2093cd27c2d01ead5bbcab614c748244905",
+  "did": "did:key:z6MkwbkchzYrQFMToBkyYBNj695XLWBv2S2ppPV3RFizRDV4",
+  "schema": "technocore-contribution-proof-v1",
+  "signature": "5Px1pbRrnYcvobbtkkyy1-NGJF3bQMN6HuF7LIkTJB_mu90kiYsSozZ4vHbfq1g79Jm8ruGxi8l12mUKx3BVBg"
+}
